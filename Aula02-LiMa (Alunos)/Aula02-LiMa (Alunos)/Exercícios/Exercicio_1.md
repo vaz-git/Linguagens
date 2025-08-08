@@ -1,0 +1,1 @@
+<blockquote>"É melhor morrer de pé do que viver de joelhos." - <b>George Orwell</b></blockquote>
